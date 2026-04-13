@@ -1,0 +1,402 @@
+2026-04-09 23:03:31,416 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:14:03,175 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:14:07,703 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:14:10,407 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:14:10,426 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:14:10,632 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:14:18,697 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:14:18,713 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:14:18,802 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:14:18,813 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:14:18,857 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:14:18,858 - __main__ - INFO - Generating response from Gemini model
+2026-04-09 23:14:19,992 - __main__ - ERROR - Error generating response: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2026-04-09 23:14:27,045 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:14:27,073 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:14:27,157 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:14:27,163 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:14:27,223 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:14:27,224 - __main__ - INFO - Generating response from Gemini model
+2026-04-09 23:14:28,255 - __main__ - ERROR - Error generating response: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2026-04-09 23:14:42,023 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:14:42,064 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:14:42,163 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:14:42,168 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:14:42,255 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:14:42,321 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:14:42,328 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:14:42,376 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:14:42,379 - __main__ - INFO - Generating response from Gemini model
+2026-04-09 23:14:43,547 - __main__ - ERROR - Error generating response: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2026-04-09 23:16:35,629 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:16:42,071 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:16:46,414 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:16:54,091 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:16:54,303 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:16:54,333 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:16:54,449 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:16:54,449 - __main__ - INFO - Generating response from Gemini model
+2026-04-09 23:16:56,148 - __main__ - ERROR - Error generating response: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 3.987843784s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 3
+}
+]
+2026-04-09 23:17:09,627 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:17:09,661 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:17:09,748 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:17:09,750 - __main__ - INFO - Generating response from Gemini model
+2026-04-09 23:17:10,785 - __main__ - ERROR - Error generating response: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 49.202539418s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 49
+}
+]
+2026-04-09 23:19:49,054 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:19:55,674 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:20:06,783 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:20:06,949 - __main__ - INFO - Google API configured successfully
+2026-04-09 23:20:06,970 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-09 23:20:07,077 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-09 23:20:07,077 - __main__ - INFO - Generating response from Gemini model
+2026-04-09 23:20:08,649 - __main__ - ERROR - Error generating response: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-04-10 10:35:51,346 - __main__ - INFO - Google API configured successfully
+2026-04-10 10:35:57,623 - __main__ - INFO - Google API configured successfully
+2026-04-10 10:36:03,898 - __main__ - INFO - Google API configured successfully
+2026-04-10 10:36:04,144 - __main__ - INFO - Google API configured successfully
+2026-04-10 10:36:04,165 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-10 10:36:04,245 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-10 10:36:04,245 - __main__ - INFO - Generating response from Gemini model
+2026-04-10 10:36:04,852 - __main__ - ERROR - Error generating response: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 54.722355s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 54
+}
+]
+2026-04-10 11:37:57,510 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:38:06,647 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:38:22,364 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:38:22,583 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:38:22,611 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-10 11:38:22,706 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-10 11:38:22,706 - __main__ - INFO - Generating response from Gemini model
+2026-04-10 11:38:23,873 - __main__ - ERROR - Error generating response: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 36.044730606s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 36
+}
+]
+2026-04-10 11:40:36,350 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:40:41,202 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:40:50,321 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:40:50,529 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:40:50,551 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-10 11:40:50,659 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-10 11:40:50,659 - __main__ - INFO - Generating response from Gemini model
+2026-04-10 11:40:51,301 - __main__ - ERROR - Error generating response: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-04-10 11:45:31,794 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:45:43,162 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:45:50,095 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:45:50,305 - __main__ - INFO - Google API configured successfully
+2026-04-10 11:45:50,332 - __main__ - INFO - Processing PDF file: Sandeep_ML.pdf
+2026-04-10 11:45:50,426 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-10 11:45:50,426 - __main__ - INFO - Generating response from Gemini model
+2026-04-10 11:46:28,389 - __main__ - INFO - Response generated successfully
+2026-04-10 11:46:28,391 - __main__ - INFO - Successfully parsed JSON response
+2026-04-10 11:46:28,426 - __main__ - INFO - Analysis completed and displayed to user
+2026-04-13 11:44:58,636 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:46:59,402 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:47:11,050 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:47:37,810 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:47:41,202 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:47:46,637 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:47:46,848 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:47:46,861 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:47:46,985 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:47:46,985 - __main__ - INFO - Generating response from Gemini model
+2026-04-13 11:47:59,109 - __main__ - ERROR - Error generating response: 
+  No API_KEY or ADC found. Please either:
+    - Set the `GOOGLE_API_KEY` environment variable.
+    - Manually pass the key with `genai.configure(api_key=my_api_key)`.
+    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information.
+2026-04-13 11:53:26,261 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:54:07,140 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:55:10,781 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:55:11,004 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:55:11,017 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:55:11,138 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:55:11,138 - __main__ - INFO - Generating response from Gemini model
+2026-04-13 11:55:23,283 - __main__ - ERROR - Error generating response: 
+  No API_KEY or ADC found. Please either:
+    - Set the `GOOGLE_API_KEY` environment variable.
+    - Manually pass the key with `genai.configure(api_key=my_api_key)`.
+    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information.
+2026-04-13 11:55:27,723 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:55:27,738 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:55:27,852 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:55:27,853 - __main__ - INFO - Generating response from Gemini model
+2026-04-13 11:55:28,421 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:55:28,435 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:55:28,564 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:55:28,565 - __main__ - INFO - Generating response from Gemini model
+2026-04-13 11:55:32,942 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:55:32,954 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:55:33,064 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:55:39,546 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:55:39,566 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:55:39,704 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:55:39,708 - __main__ - ERROR - Error generating response: 
+  No API_KEY or ADC found. Please either:
+    - Set the `GOOGLE_API_KEY` environment variable.
+    - Manually pass the key with `genai.configure(api_key=my_api_key)`.
+    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information.
+2026-04-13 11:55:39,800 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:55:39,926 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:55:39,926 - __main__ - INFO - Generating response from Gemini model
+2026-04-13 11:55:40,643 - __main__ - ERROR - Error generating response: 
+  No API_KEY or ADC found. Please either:
+    - Set the `GOOGLE_API_KEY` environment variable.
+    - Manually pass the key with `genai.configure(api_key=my_api_key)`.
+    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information.
+2026-04-13 11:55:52,096 - __main__ - ERROR - Error generating response: 
+  No API_KEY or ADC found. Please either:
+    - Set the `GOOGLE_API_KEY` environment variable.
+    - Manually pass the key with `genai.configure(api_key=my_api_key)`.
+    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information.
+2026-04-13 11:56:39,718 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:56:39,742 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:56:39,862 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:56:39,869 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:56:39,962 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:56:39,962 - __main__ - INFO - Generating response from Gemini model
+2026-04-13 11:56:52,064 - __main__ - ERROR - Error generating response: 
+  No API_KEY or ADC found. Please either:
+    - Set the `GOOGLE_API_KEY` environment variable.
+    - Manually pass the key with `genai.configure(api_key=my_api_key)`.
+    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information.
+2026-04-13 11:57:39,739 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:57:39,748 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:57:39,849 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:57:46,137 - __main__ - ERROR - GOOGLE_API_KEY not found in environment variables
+2026-04-13 11:57:46,146 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:57:46,229 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:57:46,232 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 11:57:46,320 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 11:57:46,321 - __main__ - INFO - Generating response from Gemini model
+2026-04-13 11:57:58,486 - __main__ - ERROR - Error generating response: 
+  No API_KEY or ADC found. Please either:
+    - Set the `GOOGLE_API_KEY` environment variable.
+    - Manually pass the key with `genai.configure(api_key=my_api_key)`.
+    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information.
+2026-04-13 12:04:56,975 - __main__ - INFO - Google API configured successfully
+2026-04-13 12:05:03,836 - __main__ - INFO - Google API configured successfully
+2026-04-13 12:05:14,367 - __main__ - INFO - Google API configured successfully
+2026-04-13 12:05:14,590 - __main__ - INFO - Google API configured successfully
+2026-04-13 12:05:14,605 - __main__ - INFO - Processing PDF file: Aswini Gen CV.pdf
+2026-04-13 12:05:14,733 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 12:05:14,733 - __main__ - INFO - Generating response from Gemini model
+2026-04-13 12:05:51,312 - __main__ - INFO - Response generated successfully
+2026-04-13 12:05:51,313 - __main__ - INFO - Successfully parsed JSON response
+2026-04-13 12:05:51,331 - __main__ - INFO - Analysis completed and displayed to user
+2026-04-13 13:01:49,981 - __main__ - INFO - Google API configured successfully
+2026-04-13 13:02:04,834 - __main__ - INFO - Google API configured successfully
+2026-04-13 13:02:18,440 - __main__ - INFO - Google API configured successfully
+2026-04-13 13:02:18,672 - __main__ - INFO - Google API configured successfully
+2026-04-13 13:02:18,706 - __main__ - INFO - Processing PDF file: Ashwini Specialized CV.pdf
+2026-04-13 13:02:19,037 - __main__ - INFO - Successfully extracted text from PDF with 1 pages
+2026-04-13 13:02:19,038 - __main__ - INFO - Generating response from Gemini model
+2026-04-13 13:02:40,122 - __main__ - INFO - Response generated successfully
+2026-04-13 13:02:40,128 - __main__ - INFO - Successfully parsed JSON response
+2026-04-13 13:02:40,192 - __main__ - INFO - Analysis completed and displayed to user
